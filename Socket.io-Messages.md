@@ -27,7 +27,7 @@ All of the messages that will be sent between the client and the server.
     - **Send:** No Data
     - **Result:** Client receives 'updated games' message.
 
-#### Game Specific Requests (NOTE: In the future the responses will be more specific instead of all of the game data)
+#### Game Specific Requests
 * **'start game':** Starts the game that is being hosted
     - **Send:** No Data
     - **Result:** All clients in game receive 'start game' message. All clients in game receive 'game data' message.
@@ -93,6 +93,7 @@ All of the messages that will be sent between the client and the server.
     - **Result:** Client receives 'game data' message.
 
 ## Server to Client
+#### NOTE: In the future the many responses will be more specific instead of sending all of the game data
 * **'send client name':** String username of the client.
 * **'chat message':** String message.
 * **'updated games':** JSON object mapping host usernames to object of host -> username and players -> list of player usernames
