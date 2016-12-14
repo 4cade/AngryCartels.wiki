@@ -93,3 +93,24 @@ All of the messages that will be sent between the client and the server.
     - **Result:** Client receives 'game data' message.
 
 ## Server to Client
+* **'send client name':** String username of the client.
+* **'chat message':** String message.
+* **'updated games':** JSON object mapping host usernames to object of host -> username and players -> list of player usernames
+* **'updated games':** JSON object mapping host usernames to object of host -> username and players -> list of player usernames
+* **'start game':** No Data
+* **'game data':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'movement':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'actions':** list of Strings of actions that should be taken which can include {"nothing", "mrmonopoly"}
+* **'rent':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'trade':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'property bought':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'update houses':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'mortgage':** JSON object with all of the data as specified [here](https://github.com/4cade/AngryCartels/wiki/GameData-Object)
+* **'new auction':** JSON of property info about the property being auctioned. JSON containing fields name (String property name), rent (list of number price progression based on houses), mortgage (number amount that it can be mortgaged for), price (number amount it costs to buy the property), type (kind of property it is, ie. railroad), owner (false if unowned, otherwise name of owner)
+* **'new auction price':** JSON with fields player (String name) and price (number).
+* **'auction winner':** String name of the winner of the auction
+* **'property info':** JSON containing fields name (String property name), rent (list of number price progression based on houses), mortgage (number amount that it can be mortgaged for), price (number amount it costs to buy the property), type (kind of property it is, ie. railroad), owner (false if unowned, otherwise name of owner)
+* **'rent info':** Number amount of the cost of rent for the property
+* **'highest rent':** Name of the property with the highest rent
+* **'all locations':** List of Strings of the names of all of the locations on the board
+* **'all unowned locations':** List of Strings of the names of all of the locations on the board that are unowned
