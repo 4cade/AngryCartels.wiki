@@ -1,7 +1,7 @@
 All of the messages that will be sent between the client and the server.
 
 ## Client to Server
-# General Requests
+#### General Requests
 * 'get client name': request for the name of the client
     - **Send:** no data
     - **Result:** client receives 'send client name' message
@@ -26,7 +26,8 @@ All of the messages that will be sent between the client and the server.
 * 'get games': asks for all of the current games being hosted
     - **Send:** no data
     - **Result:** client receives 'updated games' message.
-# Game Specific Requests (NOTE: In the future the responses will probably be more specific instead of just all of the game data)
+
+#### Game Specific Requests (NOTE: In the future the responses will be more specific instead of all of the game data)
 
 
 ## Server to Client
