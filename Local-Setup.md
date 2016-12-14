@@ -7,3 +7,5 @@
 `database connected`
 
 6. Test the server by navigating to localhost:3000 in a web browser. You should see an experimental home page for the app!
+
+From now on, any time that you want to run the server, simply enter the command `npm start`. Occasionally, the application will need new packages (usually evidenced by an error when starting the server). This can be mitigated by getting the packages by running `npm install`.
