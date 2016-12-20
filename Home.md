@@ -1,6 +1,5 @@
 Welcome to the AngryCartels wiki!
 
-All of the documentation about the application is listed below:
 ## General
 * [System Diagram](https://github.com/4cade/AngryCartels/wiki/System-Diagram)
 
