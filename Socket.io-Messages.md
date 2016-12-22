@@ -1,4 +1,4 @@
-All of the messages that will be sent between the client and the server.
+The client and server communicate through socket.io messages. Each message will have a String specifying the type of message and will have some data attached to it (often in the form of JSON).
 
 ## Client to Server
 #### General Requests
