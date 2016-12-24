@@ -1,7 +1,7 @@
 Welcome to the AngryCartels wiki!
 
 ## General
-* [System Diagram](https://github.com/4cade/AngryCartels/wiki/System-Diagram)
+* [Overall System Diagram](https://github.com/4cade/AngryCartels/wiki/Overall-System-Diagram)
 
 ## Frontend
 TODO
