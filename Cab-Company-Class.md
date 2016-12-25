@@ -13,12 +13,12 @@ Description of cabCompany Class
   - Adds a cab stand to the cab company.
   - *Parameters:* N/A
   - *Changes:* makes hasCabStand true
-  - *Returns:* N/A
+  - *Returns:* boolean true if hasCabStand becomes true
 - removeCabStand()
   - Removes a cab stand from the cab company.
   - *Parameters:* N/A
   - *Changes:* makes hasCabStand false
-  - *Returns:* N/A
+  - *Returns:* boolean true if hasCabStand becomes false
 - getValue()
   - Determines the total worth of this property (including cab stand)
   - *Parameters:* N/A
