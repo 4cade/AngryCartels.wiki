@@ -18,17 +18,17 @@ Description of the Property Class
   - *Parameters:*
     - owner: the new owner of the property
   - *Changes:* the owner of the property becomes owner
-  - *Returns:* N/A
+  - *Returns:* boolwan true if new owner is set, false if owner is already the owner
 - **mortgage()**
   - Mortgages the property.
   - *Parameters:* N/A
   - *Changes:* isMortgaged becomes true
-  - *Returns:* N/A
+  - *Returns:* boolean true if property becomes isMortgaged, false if property already isMortgaged
 - **unmortgage()**
   - Unmortgages the property.
   - *Parameters:* N/A
   - *Changes:* isMortgaged becomes false
-  - *Returns:* N/A
+  - *Returns:* boolean true if property becomes not isMortgages, false if property already not isMortgaged
 - **getValue()**
   - Determines the total worth of the property, often overridden by child classes.
   - *Parameters:* N/A
