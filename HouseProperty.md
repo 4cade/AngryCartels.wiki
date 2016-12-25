@@ -4,8 +4,8 @@ Description of HouseProperty Class
 - applicable to every rentable, housable location on the board
 - extends Property
 - initializes property with:
-  - houses - int value of houses on the property, 0< houses < 7, 4 houses + 1 hotel + 1 skyscraper
-  - housePrice - int cost per house
+  - houses: int value of houses on the property, 0< houses < 7, 4 houses + 1 hotel + 1 skyscraper
+  - housePrice: int cost per house
   - inherited attributes from [Property Class](https://github.com/4cade/AngryCartels/wiki/Property-Class)
 
 ##APIs
