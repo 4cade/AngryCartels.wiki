@@ -18,7 +18,7 @@ Description of the Property Class
   - *Parameters:*
     - owner: the new owner of the property
   - *Changes:* the owner of the property becomes owner
-  - *Returns:* boolwan true if new owner is set, false if owner is already the owner
+  - *Returns:* boolean true if new owner is set, false if owner is already the owner
 - **mortgage()**
   - Mortgages the property.
   - *Parameters:* N/A
