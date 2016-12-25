@@ -13,12 +13,12 @@ Description of HouseProperty Class
   - Adds a house to the total number of houses on the property if the property's isMortgaged is false and if houses is less than 6
   - *Parameters:* N/A
   - *Changes:* increases houses by 1
-  - *Returns:* N/A
+  - *Returns:* boolean true if house increases by 1, false if house isMortgaged or if house has max amount of houses
 - removeHouse()
   - Removes a house from the total number of houses on the property if the property has more than 0 houses
   - *Parameters:* N/A
   - *Changes:* decreases houses by 1
-  - *Returns:* N/A
+  - *Returns:* boolean true if house decreases by 1, false if house can not removeHouse
 - getValue()
   - Determines the total worth of this property (including houses)
   - *Parameters:* N/A
