@@ -10,6 +10,6 @@ TODO insert overall architecture diagram
   - [Property](https://github.com/4cade/AngryCartels/wiki/Property)
   - [HouseProperty](https://github.com/4cade/AngryCartels/wiki/HouseProperty)
   - [Railroad](https://github.com/4cade/AngryCartels/wiki/Railroad)
-  - [Cab Company]
+  - [Cab Company](https://github.com/4cade/AngryCartels/wiki/Cab-Company)
   - []
 * [Card Class](https://github.com/4cade/AngryCartels/wiki/Card-Classes)
