@@ -8,5 +8,8 @@ TODO insert overall architecture diagram
 * Location Classes:
   - [Place](https://github.com/4cade/AngryCartels/wiki/Place-Class)
   - [Property](https://github.com/4cade/AngryCartels/wiki/Place-Class)
-  - etc.
+  - [HouseProperty](https://github.com/4cade/AngryCartels/wiki/HouseProperty)
+  - [Railroad]
+  - [Cab Company]
+  - []
 * [Card Class](https://github.com/4cade/AngryCartels/wiki/Card-Classes)
