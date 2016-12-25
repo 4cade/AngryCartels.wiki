@@ -13,12 +13,12 @@ Description of the Railroad Class
   - Adds a train depot to the railroad.
   - *Parameters:* N/A
   - *Changes:* changes hasTrainDepot to true
-  - *Returns:* N/A
+  - *Returns:* boolean true if property addTrainDepot, false if property can not addTrainDepot because it isMortgaged
 - removeTrainDepot()
   - Removes a train depot from the railroad.
   - *Parameters:* N/A
   - *Changes:* changes hasTrainDepot to false
-  - *Returns:* N/A
+  - *Returns:* boolean true if property removeTrainDepot, false if property does not hasTrainDepot to remove
 - getValue()
   - Determines the total worth of this property (including train depot)
   - *Parameters:* N/A
