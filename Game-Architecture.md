@@ -5,5 +5,8 @@ TODO insert overall architecture diagram
 * [BoardManager](https://github.com/4cade/AngryCartels/wiki/BoardManager-Class)
 * [PlayerManager](https://github.com/4cade/AngryCartels/wiki/PlayerManager-Class)
 * [Player](https://github.com/4cade/AngryCartels/wiki/Player-Class)
-* [Location Classes](https://github.com/4cade/AngryCartels/wiki/Location-Classes)
-* [Card Classes](https://github.com/4cade/AngryCartels/wiki/Card-Classes)
+* Location Classes:
+  - [Place](https://github.com/4cade/AngryCartels/wiki/Place-Class)
+  - [Property](https://github.com/4cade/AngryCartels/wiki/Place-Class)
+  - etc.
+* [Card Class](https://github.com/4cade/AngryCartels/wiki/Card-Classes)
