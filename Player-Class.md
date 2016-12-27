@@ -1,15 +1,15 @@
 High level description of the purpose of this class
 
 ## Properties
-- name
+- Player objects store the state of a player, updating its state as plays are made.
 - Initializes each player with:
   - name: string (name) player's desired name
   - money: int (3200) amount of money the player has
   - properties: list ([]) of Property Objects the player owns
-  - busTickets: key ({}) of busTicket to quantity the player has
+  - busTickets: JSON ({}) key of busTicket to quantity the player has
   - forward: boolean (true) direction player is moving
   - location: string (startingSpace) location player is at
-  - specialCards: key ({}) of specialCards to quantity the player has
+  - specialCards: JSON ({}) key of specialCards to quantity the player has
 
 ## API
 - **toJSON()**
