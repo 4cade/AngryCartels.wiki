@@ -1,7 +1,6 @@
-High level description of the purpose of this class
+Player objects store the state of a player, updating its state as plays are made
 
 ## Properties
-- Player objects store the state of a player, updating its state as plays are made.
 - Initializes each player with:
   - name: string (name) player's desired name
   - money: int (3200) amount of money the player has
