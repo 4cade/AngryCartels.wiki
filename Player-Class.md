@@ -2,15 +2,77 @@ High level description of the purpose of this class
 
 ## Properties
 - name
-- other stuff
-- etc.
+- Initializes each player with:
+  - name: string (name) player's desired name
+  - money: int (3200) amount of money the player has
+  - properties: list ([]) of Property Objects the player owns
+  - busTickets: key ({}) of busTicket to quantity the player has
+  - forward: boolean (true) direction player is moving
+  - location: string (startingSpace) location player is at
+  - specialCards: key ({}) of specialCards to quantity the player has
 
 ## API
+- **toJSON()**
+  - Creates a JSON version of each player
+  - *Parameters:* N/A
+  - *Change:* N/A
+  - *Return:* JSON representation without functions
+- **getNetWorth()**
+  - Calculates the net worth of the player
+  - *Parameters:* N/A
+  - *Change:* N/A
+  - *Return:* int net worth of the player
 - **canAfford(amt)**
   - Determines if the player can afford to buy an item of a certain amount amt
   - *Parameters:*
     - amt: numerical amount of money to check affordability with
   - *Changes:* N/A
   - *Returns:* true if player can afford, false otherwise
-- *other*
-- *etc*
+- **gainProperty(property)**
+  - The player acquires the specified property.
+  - *Parameters:*
+    - property: Object of the property
+  - *Change:* adds property to player's properties
+  - *Return:* boolean true if property is added, false otherwise
+- **loseProperty(property)**
+  - The player loses the specified property.
+  - *Parameters:*
+    - property: Object of the property
+  - *Change:* removes property from player's properties
+  - *Return:* boolean true if property is removed, false 
+- **deltaMoney(amt)**
+  - The player's money changes by a certain amount.
+  - *Parameters:* 
+    - amt: int of money to change by (can be pos/neg)
+  - *Change:* amount of money player has
+  - *Return:* boolean true if player still has money left, false if negative (bankrupt)
+- **gainBusPass(pass)**
+  - The player acquires the specified bus pass.
+  - *Parameters:* 
+    - pass: string name of the bus pass
+  - *Change:* adds pass to player's busTickets
+  - *Return:* boolean true if pass added, false otherwise
+- **useBusPass(pass)**
+  - The player uses the specified bus pass and loses it.
+  - *Parameters:* 
+    - pass: string name of the bus pass
+  - *Change:* removes pass from player's busTickets
+  - *Return:* boolean true if pass is used, false if do not own pass to use
+- **gainSpecialCard(card)**
+  - The player acquires the specified chance/community chest card.
+  - *Parameters:*
+    -  card: Object name of the card
+  - *Change:* adds card to player's specialCards
+  - *Return:* boolean true if card is added, false otherwise
+- **useSpecialCard(card)**
+  - The player uses the specified chance/community chest card and loses it.
+  - *Parameters:* 
+    - card: Object name of the card
+  - *Change:* removes card from player's specialCards
+  - *Return:* boolean true if card is used, false otherwise
+- **moveToLocation(moveInfo)**
+  - The player moves to a new Location possibly gains money.
+  - *Parameters:* 
+    - moveInfo: JSON object with params moneyGained (int amount), currentLocation (Place object), and movedTo (list of Strings specifying the spots landed on to get to the current location)
+  - *Change:* location becomes final location in movedTo
+  - *Return:* N/A
