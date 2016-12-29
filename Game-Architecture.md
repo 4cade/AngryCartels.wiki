@@ -12,4 +12,4 @@ TODO insert overall architecture diagram
   - [Railroad](https://github.com/4cade/AngryCartels/wiki/Railroad-Class)
   - [Cab Company](https://github.com/4cade/AngryCartels/wiki/Cab-Company-Class)
   - [Utility](https://github.com/4cade/AngryCartels/wiki/Utility-Class)
-* [Card Class](https://github.com/4cade/AngryCartels/wiki/Card-Classes)
+* [Card Class](https://github.com/4cade/AngryCartels/wiki/Card-Class)
