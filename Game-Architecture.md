@@ -1,4 +1,4 @@
-TODO insert overall architecture diagram
+[[img/backend.png]]
 
 ## Links to Parts
 * [Game](https://github.com/4cade/AngryCartels/wiki/Game-Class)
