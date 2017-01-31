@@ -10,7 +10,7 @@ Movement:
 - mrmonopoly
 - jail
 - teleport
-
+- bus
 
 Actions on a Space:
 - buy
