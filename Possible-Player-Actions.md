@@ -1,3 +1,19 @@
 - roll
 - build
 - trade
+- mrmonopoly
+- jail
+- teleport
+- rent
+- taxi
+- buy
+- build (set houses/upgrade)
+- mortgage
+- unmortgage
+- up auction
+- set auction price
+- roll3
+- squeeze
+- draw misfortune
+- draw fortune
+- use special
