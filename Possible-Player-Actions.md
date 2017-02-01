@@ -22,3 +22,6 @@ Actions on a Space:
 - squeeze
 - draw misfortune
 - draw fortune
+
+Automatically Called:
+- draw bus pass
