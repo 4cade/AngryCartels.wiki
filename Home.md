@@ -2,10 +2,9 @@ Welcome to the AngryCartels wiki!
 
 ## General
 * [Overall System Diagram](https://github.com/4cade/AngryCartels/wiki/Overall-System-Diagram)
-* [Possible Player Actions](https://github.com/4cade/AngryCartels/wiki/Possible-Player-Actions)
 
 ## Frontend
-TODO
+* [Possible Player Actions](https://github.com/4cade/AngryCartels/wiki/Possible-Player-Actions)
 
 ## Backend
 * [Setup the application's server to run locally](https://github.com/4cade/AngryCartels/wiki/Local-Setup)
