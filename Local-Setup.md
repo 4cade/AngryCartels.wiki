@@ -4,7 +4,6 @@
 4. Run `npm install`. Your console will print out a lot of stuff and the node_modules/ directory will appear.
 5. Run `npm start`. Your console should print out
 `Angry Cartels is running on port 3000`
-`database connected`
 
 6. Test the server by navigating to localhost:3000 in a web browser. You should see an experimental home page for the app!
 
