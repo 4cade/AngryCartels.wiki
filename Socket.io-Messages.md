@@ -78,45 +78,45 @@ The client can send various messages to the server to allow actions to occur.
 - 'up auction': Starts an auction for the property
     - Input: string name of property
     - Result: 'new auction'
-- 'set auction price': 
-    - Input:
-    - Result: 
-- 'draw fortune': 
-    - Input:
-    - Result: 
-- 'draw misfortune': 
-    - Input:
-    - Result: 
-- 'use special card': 
-    - Input:
-    - Result: 
-- 'roll3': 
-    - Input:
-    - Result: 
-- 'squeeze': 
-    - Input:
-    - Result: 
-- 'end turn': 
-    - Input:
-    - Result: 
-- 'get actions': 
-    - Input:
-    - Result: 
-- 'property info': 
-    - Input:
-    - Result: 
-- 'rent info': 
-    - Input:
-    - Result: 
-- 'highest rent': 
-    - Input:
-    - Result: 
-- 'all locations': 
-    - Input:
-    - Result: 
-- 'all unowned': 
-    - Input:
-    - Result: 
-- 'request game data': 
-    - Input:
-    - Result: 
+- 'set auction price': Sets the auction price for the client
+    - Input: numerical price to pay
+    - Result: 'auction winner'
+- 'draw fortune': Draws a fortune card for the client
+    - Input: None
+    - Result: 'special card'
+- 'draw misfortune': Draws a misfortune card for the client
+    - Input: None
+    - Result: 'special card'
+- 'use special card': Uses a fortune/misfortune card
+    - Input: JSON card with all of the fields that were originally sent
+    - Result: 'special card used'
+- 'roll3': Performs a roll3 action for the client
+    - Input: None
+    - Result: 'roll3'
+- 'squeeze': Performs a squeeze play action for the client
+    - Input: None
+    - Result: 'squeeze'
+- 'end turn': Ends the turn for the client
+    - Input: None
+    - Result: 'next turn'
+- 'get actions': Get actions for the player.
+    - Input: JSON {player: <name>}
+    - Result: 'actions'
+- 'property info': Gets information about the property
+    - Input: string name of property
+    - Result: 'property info'
+- 'rent info': Gets rent information about the property
+    - Input: string name of property
+    - Result: 'rent info'
+- 'highest rent': States the current property with highest rent
+    - Input: None
+    - Result: 'highest rent'
+- 'all locations': Gives information about all of the locations on the board
+    - Input: None
+    - Result: 'all locations'
+- 'all unowned': Gives information about all unowned location on the board
+    - Input: None
+    - Result: 'all unowned'
+- 'request game data': Requests the game data for the client
+    - Input: None
+    - Result: 'game data'
