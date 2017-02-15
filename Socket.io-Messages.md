@@ -21,33 +21,102 @@ The client can send various messages to the server to allow actions to occur.
     - Result: 'chat message'
 
 ### Game Actions
-- '': 
+- 'create game': 
     - Input:
     - Result: 
-- '': 
+- 'stop hosting game': 
     - Input:
     - Result: 
-- '': 
+- 'join game': 
     - Input:
     - Result: 
-- '': 
+- 'leave game': 
     - Input:
     - Result: 
-- '': 
+- 'get games': 
     - Input:
     - Result: 
-- '': 
+- 'start game': 
     - Input:
     - Result: 
-- '': 
+- 'roll': 
     - Input:
     - Result: 
-- '': 
+- 'mrmonopoly': 
     - Input:
     - Result: 
-- '': 
+- 'jail': 
     - Input:
     - Result: 
-- '': 
+- 'teleport': 
+    - Input:
+    - Result:
+- 'rent': 
+    - Input:
+    - Result: 
+- 'taxi': 
+    - Input:
+    - Result: 
+- 'bus': 
+    - Input:
+    - Result: 
+- 'trade': 
+    - Input:
+    - Result: 
+- 'buy': 
+    - Input:
+    - Result: 
+- 'set houses': 
+    - Input:
+    - Result: 
+- 'mortgage': 
+    - Input:
+    - Result: 
+- 'unmortgage': 
+    - Input:
+    - Result: 
+- 'up auction': 
+    - Input:
+    - Result: 
+- 'set auction price': 
+    - Input:
+    - Result: 
+- 'draw fortune': 
+    - Input:
+    - Result: 
+- 'draw misfortune': 
+    - Input:
+    - Result: 
+- 'use special card': 
+    - Input:
+    - Result: 
+- 'roll3': 
+    - Input:
+    - Result: 
+- 'squeeze': 
+    - Input:
+    - Result: 
+- 'end turn': 
+    - Input:
+    - Result: 
+- 'get actions': 
+    - Input:
+    - Result: 
+- 'property info': 
+    - Input:
+    - Result: 
+- 'rent info': 
+    - Input:
+    - Result: 
+- 'highest rent': 
+    - Input:
+    - Result: 
+- 'all locations': 
+    - Input:
+    - Result: 
+- 'all unowned': 
+    - Input:
+    - Result: 
+- 'request game data': 
     - Input:
     - Result: 
