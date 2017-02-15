@@ -45,39 +45,39 @@ The client can send various messages to the server to allow actions to occur.
 - 'mrmonopoly': Makes the client do a Mr. Monopoly action.
     - Input: None
     - Result: 'movement'
-- 'jail': 
-    - Input:
-    - Result: 
-- 'teleport': 
-    - Input:
-    - Result:
-- 'rent': 
-    - Input:
-    - Result: 
-- 'taxi': 
-    - Input:
-    - Result: 
-- 'bus': 
-    - Input:
-    - Result: 
-- 'trade': 
-    - Input:
-    - Result: 
-- 'buy': 
-    - Input:
-    - Result: 
-- 'set houses': 
-    - Input:
-    - Result: 
-- 'mortgage': 
-    - Input:
-    - Result: 
-- 'unmortgage': 
-    - Input:
-    - Result: 
-- 'up auction': 
-    - Input:
-    - Result: 
+- 'jail': Handles a jail turn for the player
+    - Input: JSON {pay: boolean}
+    - Result: 'jail'
+- 'teleport': The client teleports to the specified location
+    - Input: JSON {location: <string name>}
+    - Result: 'movement'
+- 'rent': Charges rent based on the client's current location
+    - Input: None
+    - Result: 'rent'
+- 'taxi': Lets the client take a taxi ride to a location
+    - Input: JSON {location: <string name>}
+    - Result: 'taxi'
+- 'bus': Lets the client use a bus pass to move to a location
+    - Input: JSON {pass: <bus pass name, location: <location name>}
+    - Result: 'movement'
+- 'trade': Executes a trade with another player 
+    - Input: JSON object with 6 fields: player1 (name of first player in trade), player2 (name of second player in trade), properties1  (list of properties that the first player is trading), properties2 (list of properties that the second player is trading), wealth1 (money that first player is trading), and wealth2 (money that the second player is trading)
+    - Result: 'trade'
+- 'buy': Buys a property for the player
+    - Input: JSON with fields player (name of player), location (name of location),price (price for the property) **only if auction**
+    - Result: 'property bought'
+- 'set houses': Sets houses to specific amounts on properties for the client
+    - Input: JSON key property to preferred number of houses
+    - Result: 'update houses'
+- 'mortgage': Mortgages the properties for the client
+    - Input: list of strings of properties to mortgage
+    - Result: 'mortgage'
+- 'mortgage': Unmortgages the properties for the client
+    - Input: list of strings of properties to unmortgage
+    - Result: 'unmortgage'
+- 'up auction': Starts an auction for the property
+    - Input: string name of property
+    - Result: 'new auction'
 - 'set auction price': 
     - Input:
     - Result: 
