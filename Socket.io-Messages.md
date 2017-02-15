@@ -120,3 +120,8 @@ The client can send various messages to the server to allow actions to occur.
 - 'request game data': Requests the game data for the client
     - Input: None
     - Result: 'game data'
+
+
+## Server Messages
+
+TODO, but you can check out synchronizer.js to see what is going on with each message. It's reasonably documented
