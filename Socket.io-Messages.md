@@ -21,30 +21,30 @@ The client can send various messages to the server to allow actions to occur.
     - Result: 'chat message'
 
 ### Game Actions
-- 'create game': 
-    - Input:
-    - Result: 
-- 'stop hosting game': 
-    - Input:
-    - Result: 
-- 'join game': 
-    - Input:
-    - Result: 
-- 'leave game': 
-    - Input:
-    - Result: 
-- 'get games': 
-    - Input:
-    - Result: 
-- 'start game': 
-    - Input:
-    - Result: 
-- 'roll': 
-    - Input:
-    - Result: 
-- 'mrmonopoly': 
-    - Input:
-    - Result: 
+- 'create game': Makes the requesting client the host of a new game
+    - Input: None
+    - Result: 'in game', 'updated games'
+- 'stop hosting game': Deletes the game being hosted by the sending client and kicks out any people in the game.
+    - Input: None
+    - Result: 'kick game', 'updated games'
+- 'join game': Joins the game of the host.
+    - Input: String name of username of host.
+    - Result: 'in room', 'updated games'
+- 'leave game': Leaves the game of the client is in.
+    - Input: None
+    - Result: 'updated games'
+- 'get games': Sends the listing of games to the client.
+    - Input: None
+    - Result: 'updated games'
+- 'start game': Starts the game and generates the game board.
+    - Input: None
+    - Result: 'start game', 'game data'
+- 'roll': Rolls the dice for the client.
+    - Input: None
+    - Result: 'draw bus pass', 'movement'
+- 'mrmonopoly': Makes the client do a Mr. Monopoly action.
+    - Input: None
+    - Result: 'movement'
 - 'jail': 
     - Input:
     - Result: 
