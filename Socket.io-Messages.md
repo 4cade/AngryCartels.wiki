@@ -8,7 +8,7 @@ The client can send various messages to the server to allow actions to occur.
 
 ### General
 - 'join': Makes it so that the socket actually joins the system and sets the username. NOTE: Other operations won't work if this step doesn't happen.
-    - Input: {"username": <username>}
+    - Input: {"username": username}
     - Result: 'send client name', 'in room', 'game data'
 - 'get client name': Makes a request for the username
     - Input: None
@@ -49,16 +49,16 @@ The client can send various messages to the server to allow actions to occur.
     - Input: JSON {pay: boolean}
     - Result: 'jail'
 - 'teleport': The client teleports to the specified location
-    - Input: JSON {location: <string name>}
+    - Input: JSON {location: string_name}
     - Result: 'movement'
 - 'rent': Charges rent based on the client's current location
     - Input: None
     - Result: 'rent'
 - 'taxi': Lets the client take a taxi ride to a location
-    - Input: JSON {location: <string name>}
+    - Input: JSON {location: string_name}
     - Result: 'taxi'
 - 'bus': Lets the client use a bus pass to move to a location
-    - Input: JSON {pass: <bus pass name, location: <location name>}
+    - Input: JSON {pass: bus_pass_name, location: location_name}
     - Result: 'movement'
 - 'trade': Executes a trade with another player 
     - Input: JSON object with 6 fields: player1 (name of first player in trade), player2 (name of second player in trade), properties1  (list of properties that the first player is trading), properties2 (list of properties that the second player is trading), wealth1 (money that first player is trading), and wealth2 (money that the second player is trading)
@@ -100,7 +100,7 @@ The client can send various messages to the server to allow actions to occur.
     - Input: None
     - Result: 'next turn'
 - 'get actions': Get actions for the player.
-    - Input: JSON {player: <name>}
+    - Input: JSON {player: name}
     - Result: 'actions'
 - 'property info': Gets information about the property
     - Input: string name of property
